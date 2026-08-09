@@ -651,6 +651,105 @@ ul {
   line-height: 1.7;
 }
 
+/* Why Us Closing Statement */
+.why-us-closing {
+  max-width: 720px;
+  margin: 50px auto 0;
+  text-align: center;
+  padding: 32px 40px;
+  background: linear-gradient(135deg, var(--color-accent-bg), var(--color-white));
+  border: 1px solid var(--color-accent-light);
+  border-radius: var(--radius-lg);
+  position: relative;
+}
+
+.why-us-closing::before {
+  content: '"';
+  position: absolute;
+  top: -10px;
+  left: 24px;
+  font-size: 4rem;
+  color: var(--color-primary);
+  opacity: 0.15;
+  font-family: Georgia, serif;
+  line-height: 1;
+}
+
+.why-us-closing p {
+  font-size: 1.05rem;
+  color: var(--color-text-dark);
+  font-weight: 500;
+  line-height: 1.8;
+}
+
+/* ========================================
+   ENGLISH SECTION
+   ======================================== */
+.english-section {
+  background: #f1f5f9;
+  padding: 80px 0;
+}
+
+.english-section .section-title {
+  font-family: 'Inter', 'Noto Sans TC', sans-serif;
+  letter-spacing: -0.3px;
+}
+
+.english-section .section-subtitle {
+  font-family: 'Inter', 'Noto Sans TC', sans-serif;
+  color: var(--color-text-muted);
+}
+
+.english-card {
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 40px;
+  box-shadow: var(--shadow-sm);
+}
+
+.english-card h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  margin-bottom: 12px;
+  font-family: 'Inter', 'Noto Sans TC', sans-serif;
+}
+
+.english-card h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-text-dark);
+  margin: 24px 0 8px;
+  font-family: 'Inter', 'Noto Sans TC', sans-serif;
+}
+
+.english-card p {
+  font-size: 0.95rem;
+  color: var(--color-text-body);
+  line-height: 1.8;
+  margin-bottom: 12px;
+}
+
+.english-card ul {
+  padding-left: 20px;
+  margin-bottom: 16px;
+}
+
+.english-card ul li {
+  font-size: 0.95rem;
+  color: var(--color-text-body);
+  line-height: 1.8;
+  margin-bottom: 8px;
+  list-style: disc;
+  padding-left: 4px;
+}
+
+.english-card ul li strong {
+  color: var(--color-text-dark);
+  font-weight: 600;
+}
+
 /* ========================================
    CONTACT SECTION
    ======================================== */
