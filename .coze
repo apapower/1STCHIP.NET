@@ -11,7 +11,7 @@ build = ["pnpm", "install"]
 run = [
   "sh",
   "-c",
-  "npx serve -l ${DEPLOY_RUN_PORT} -s ."
+  "pnpm exec serve -l ${DEPLOY_RUN_PORT} -s ."
 ]
 
 [deploy]
@@ -19,5 +19,5 @@ build = ["pnpm", "install"]
 run = [
   "sh",
   "-c",
-  "npx serve -l ${DEPLOY_RUN_PORT} -s ."
+  "pnpm exec serve -l ${DEPLOY_RUN_PORT} -s ."
 ]
