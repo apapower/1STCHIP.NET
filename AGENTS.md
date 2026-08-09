@@ -10,7 +10,7 @@
 - 纯 HTML5 + CSS3 + Vanilla JavaScript
 - 无框架、无构建步骤
 - Google Fonts: Noto Sans TC + Inter（使用 fonts.googleapis.cn 域名）
-- Python http.server 作为开发/生产静态服务器
+- Node.js serve 作为开发/生产静态服务器（npx serve）
 
 ## 目录结构
 ```
@@ -41,7 +41,7 @@
 - `--transition-base: cubic-bezier(0.16, 1, 0.3, 1)` 缓动曲线
 
 ## 开发命令
-- 启动服务：`python -m http.server ${DEPLOY_RUN_PORT} --bind 0.0.0.0`
+- 启动服务：`npx serve -l ${DEPLOY_RUN_PORT} -s .`
 - 无构建步骤，修改文件后刷新浏览器即可
 
 ## 注意事项
