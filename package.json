@@ -1,0 +1,12 @@
+{
+  "name": "1stchip-website",
+  "version": "1.0.0",
+  "description": "1STCHIP CO., LTD. - 豐權佑電子有限公司官方網站",
+  "private": true,
+  "scripts": {
+    "start": "serve -l ${DEPLOY_RUN_PORT} -s ."
+  },
+  "dependencies": {
+    "serve": "^14.2.6"
+  }
+}

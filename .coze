@@ -7,17 +7,17 @@ version = "0.0.32"
 appliedPatches = [ ]
 
 [dev]
-build = [ ]
+build = ["pnpm", "install"]
 run = [
   "sh",
   "-c",
-  "npx serve -l ${DEPLOY_RUN_PORT} -s ."
+  "pnpm start"
 ]
 
 [deploy]
-build = [ ]
+build = ["pnpm", "install"]
 run = [
   "sh",
   "-c",
-  "npx serve -l ${DEPLOY_RUN_PORT} -s ."
+  "pnpm start"
 ]
