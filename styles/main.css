@@ -161,21 +161,21 @@ ul {
 
 /* Language visibility control */
 [data-lang="en"] {
-  display: none;
+  display: none !important;
 }
 
 body.lang-en [data-lang="zh"] {
-  display: none;
+  display: none !important;
 }
 
 body.lang-en [data-lang="en"] {
-  display: block;
+  display: revert !important;
 }
 
 /* Special case for inline elements */
 body.lang-en [data-lang="en"].inline,
 [data-lang="zh"].inline {
-  display: inline;
+  display: inline !important;
 }
 
 /* Inline nav container for language toggle */
@@ -183,6 +183,10 @@ body.lang-en [data-lang="en"].inline,
   display: inline-flex;
   align-items: center;
   gap: 32px;
+}
+
+body.lang-en .inline-nav[data-lang="en"] {
+  display: inline-flex !important;
 }
 
 .inline-nav a {
