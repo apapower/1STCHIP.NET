@@ -19,5 +19,5 @@ build = ["pnpm", "install"]
 run = [
   "sh",
   "-c",
-  "pnpm exec serve -l ${DEPLOY_RUN_PORT} -s ."
+  "./node_modules/.bin/serve -l ${DEPLOY_RUN_PORT} -s ."
 ]
