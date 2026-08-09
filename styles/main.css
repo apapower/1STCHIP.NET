@@ -169,12 +169,15 @@ body.lang-en [data-lang="zh"] {
 }
 
 body.lang-en [data-lang="en"] {
-  display: revert !important;
+  display: block !important;
 }
 
-/* Special case for inline elements */
-body.lang-en [data-lang="en"].inline,
-[data-lang="zh"].inline {
+/* Inline elements for nav */
+body.lang-en .inline-nav[data-lang="en"] {
+  display: inline-flex !important;
+}
+
+body.lang-en [data-lang="en"].inline-span {
   display: inline !important;
 }
 
@@ -630,6 +633,11 @@ body.lang-en .inline-nav[data-lang="en"] {
   transition: all 0.3s var(--transition-base);
 }
 
+.about-service-card-body {
+  flex: 1;
+  min-width: 0;
+}
+
 .about-service-card:hover {
   transform: translateY(-3px);
   box-shadow: var(--shadow-card-hover);
@@ -654,14 +662,16 @@ body.lang-en .inline-nav[data-lang="en"] {
   color: var(--color-white);
 }
 
-.about-service-card h4 {
+.about-service-card h4,
+.about-service-card-body h4 {
   font-size: 0.95rem;
   font-weight: 600;
   color: var(--color-text-dark);
   margin-bottom: 6px;
 }
 
-.about-service-card p {
+.about-service-card p,
+.about-service-card-body p {
   font-size: 0.85rem;
   color: var(--color-text-muted);
   line-height: 1.7;
@@ -749,6 +759,10 @@ body.lang-en .inline-nav[data-lang="en"] {
   color: var(--color-text-dark);
   font-weight: 500;
   line-height: 1.8;
+}
+
+.about-closing p[data-lang="en"] {
+  font-family: 'Inter', 'Noto Sans TC', sans-serif;
 }
 
 .english-card h4 {
