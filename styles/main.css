@@ -114,6 +114,128 @@ ul {
 }
 
 /* ========================================
+   LANGUAGE TOGGLE
+   ======================================== */
+.lang-toggle {
+  padding: 6px 14px;
+  border: 1.5px solid rgba(255, 255, 255, 0.3);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--color-white);
+  font-size: 0.85rem;
+  font-weight: 600;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  transition: all 0.3s var(--transition-base);
+  margin-left: 16px;
+  letter-spacing: 0.5px;
+}
+
+.navbar.scrolled .lang-toggle {
+  color: var(--color-text-dark);
+  border-color: var(--color-border);
+}
+
+.lang-toggle:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.navbar.scrolled .lang-toggle:hover {
+  background: var(--color-bg-light);
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.lang-toggle.en {
+  background: var(--color-secondary);
+  border-color: var(--color-secondary);
+  color: var(--color-white);
+}
+
+.navbar.scrolled .lang-toggle.en {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+/* Language visibility control */
+[data-lang="en"] {
+  display: none;
+}
+
+body.lang-en [data-lang="zh"] {
+  display: none;
+}
+
+body.lang-en [data-lang="en"] {
+  display: block;
+}
+
+/* Special case for inline elements */
+body.lang-en [data-lang="en"].inline,
+[data-lang="zh"].inline {
+  display: inline;
+}
+
+/* Inline nav container for language toggle */
+.inline-nav {
+  display: inline-flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.inline-nav a {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.85);
+  position: relative;
+  padding: 4px 0;
+  transition: color 0.3s var(--transition-base);
+}
+
+.navbar.scrolled .inline-nav a {
+  color: var(--color-text-body);
+}
+
+.inline-nav a::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--color-secondary);
+  transition: width 0.3s var(--transition-base);
+  border-radius: 1px;
+}
+
+.inline-nav a:hover::after,
+.inline-nav a.active::after {
+  width: 100%;
+}
+
+.inline-nav a:hover {
+  color: var(--color-white);
+}
+
+.navbar.scrolled .inline-nav a:hover {
+  color: var(--color-primary);
+}
+
+@media (max-width: 768px) {
+  .inline-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  .inline-nav a {
+    font-size: 1.2rem;
+    color: var(--color-white) !important;
+  }
+}
+
+/* ========================================
    NAVIGATION
    ======================================== */
 .navbar {
@@ -976,6 +1098,21 @@ ul {
 
   .nav-links a {
     font-size: 1.2rem;
+    color: var(--color-white) !important;
+  }
+
+  .lang-toggle {
+    margin-left: 0;
+    margin-top: 12px;
+    padding: 10px 24px;
+    font-size: 1rem;
+    color: var(--color-white) !important;
+    border-color: rgba(255, 255, 255, 0.3) !important;
+  }
+
+  .lang-toggle.en {
+    background: var(--color-secondary) !important;
+    border-color: var(--color-secondary) !important;
     color: var(--color-white) !important;
   }
 

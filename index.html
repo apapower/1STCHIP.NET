@@ -19,11 +19,19 @@
           <span>1STCHIP</span>
         </a>
         <div class="nav-links" id="navLinks">
-          <a href="#home">首頁</a>
-          <a href="#about">關於我們</a>
-          <a href="#services">服務項目</a>
-          <a href="#english">English</a>
-          <a href="#contact">聯絡我們</a>
+          <div data-lang="zh" class="inline-nav">
+            <a href="#home">首頁</a>
+            <a href="#about">關於我們</a>
+            <a href="#services">服務項目</a>
+            <a href="#contact">聯絡我們</a>
+          </div>
+          <div data-lang="en" class="inline-nav">
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+          </div>
+          <button class="lang-toggle" id="langToggle">EN</button>
         </div>
         <button class="nav-toggle" id="navToggle" aria-label="選單">
           <span></span>
@@ -36,7 +44,8 @@
     <!-- ======== HERO ======== -->
     <section class="hero" id="home">
       <div class="container">
-        <div class="hero-content">
+        <!-- Chinese Hero -->
+        <div data-lang="zh" class="hero-content">
           <div class="hero-badge">
             <span class="hero-badge-dot"></span>
             成立於 2018 年 &middot; 值得信賴的電子零件夥伴
@@ -59,53 +68,116 @@
             </a>
           </div>
         </div>
+        <!-- English Hero -->
+        <div data-lang="en" class="hero-content">
+          <div class="hero-badge">
+            <span class="hero-badge-dot"></span>
+            Established 2018 &middot; Your Trusted Electronics Partner
+          </div>
+          <h1>
+            1STCHIP CO., LTD. &mdash;<br />
+            Your Trusted <span class="highlight">Electronic Component</span> Partner
+          </h1>
+          <p class="hero-subtitle">
+            1STCHIP CO., LTD. &mdash; Professional Electronic Component Supply &amp; Integration Services
+          </p>
+          <div class="hero-buttons">
+            <a href="#contact" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Contact Us
+            </a>
+            <a href="#services" class="btn btn-outline">
+              Our Services
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+        </div>
       </div>
       <div class="hero-stats">
         <div class="hero-stat-card">
           <div class="hero-stat-number">25+</div>
-          <div class="hero-stat-label">專業團隊成員</div>
+          <div data-lang="zh" class="hero-stat-label">專業團隊成員</div>
+          <div data-lang="en" class="hero-stat-label">Team Members</div>
         </div>
         <div class="hero-stat-card">
           <div class="hero-stat-number">2018</div>
-          <div class="hero-stat-label">成立以來</div>
+          <div data-lang="zh" class="hero-stat-label">成立以來</div>
+          <div data-lang="en" class="hero-stat-label">Founded</div>
         </div>
-        </div>
+      </div>
     </section>
 
     <!-- ======== ABOUT ======== -->
     <section class="about section-padding" id="about">
       <div class="container">
-        <h2 class="section-title fade-up">關於豐權佑</h2>
-        <p class="section-subtitle fade-up">深耕電子零組件領域，以專業與誠信贏得客戶信賴</p>
+        <h2 data-lang="zh" class="section-title fade-up">關於豐權佑</h2>
+        <h2 data-lang="en" class="section-title fade-up">About 1STCHIP</h2>
+        <p data-lang="zh" class="section-subtitle fade-up">深耕電子零組件領域，以專業與誠信贏得客戶信賴</p>
+        <p data-lang="en" class="section-subtitle fade-up">Deeply rooted in electronic components, winning trust through expertise and integrity</p>
         <div class="about-grid">
-          <div class="about-text fade-up">
+          <!-- Chinese About -->
+          <div data-lang="zh" class="about-text fade-up">
             <h3>公司簡介</h3>
             <p>
               豐權佑電子有限公司（1STCHIP CO., LTD.）成立於 2018 年，為專業的電子元件供應與整合服務商。我們深耕電子零組件領域，致力於為全球客戶提供高效、可靠且彈性的供應鏈與技術解決方案。
             </p>
           </div>
+          <!-- English About -->
+          <div data-lang="en" class="about-text fade-up">
+            <h3>Company Profile</h3>
+            <p>
+              Established in 2018, <strong>1STCHIP CO., LTD.</strong> is a leading provider of electronic component distribution and integrated technical services. We are dedicated to delivering efficient, reliable, and flexible supply chain solutions to partners worldwide.
+            </p>
+          </div>
+          <!-- Highlights -->
           <div class="about-highlights fade-up">
-            
-            <div class="about-highlight-card">
-              <div class="about-highlight-icon">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            <!-- ZH Highlights -->
+            <div data-lang="zh">
+              <div class="about-highlight-card">
+                <div class="about-highlight-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </div>
+                <h4>專業服務團隊</h4>
+                <p>深耕電子零組件領域，提供高效、可靠的供應鏈解決方案</p>
               </div>
-              <h4>專業服務團隊</h4>
-              <p>深耕電子零組件領域，提供高效、可靠的供應鏈解決方案</p>
+              <div class="about-highlight-card">
+                <div class="about-highlight-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                </div>
+                <h4>全球渠道整合</h4>
+                <p>國際化供應鏈網絡，靈活應對全球市場需求</p>
+              </div>
+              <div class="about-highlight-card">
+                <div class="about-highlight-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <h4>新北服務據點</h4>
+                <p>位於新北市中和區，提供在地化即時服務與支援</p>
+              </div>
             </div>
-            <div class="about-highlight-card">
-              <div class="about-highlight-icon">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            <!-- EN Highlights -->
+            <div data-lang="en">
+              <div class="about-highlight-card">
+                <div class="about-highlight-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </div>
+                <h4>Professional Team</h4>
+                <p>Experienced professionals delivering reliable supply chain solutions</p>
               </div>
-              <h4>全球渠道整合</h4>
-              <p>國際化供應鏈網絡，靈活應對全球市場需求</p>
-            </div>
-            <div class="about-highlight-card">
-              <div class="about-highlight-icon">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div class="about-highlight-card">
+                <div class="about-highlight-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                </div>
+                <h4>Global Network</h4>
+                <p>International supply chain network serving global market demands</p>
               </div>
-              <h4>新北服務據點</h4>
-              <p>位於新北市中和區，提供在地化即時服務與支援</p>
+              <div class="about-highlight-card">
+                <div class="about-highlight-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <h4>Taipei Base</h4>
+                <p>Located in Zhonghe, New Taipei City, providing local support</p>
+              </div>
             </div>
           </div>
         </div>
@@ -115,36 +187,50 @@
     <!-- ======== SERVICES ======== -->
     <section class="services section-padding" id="services">
       <div class="container">
-        <h2 class="section-title fade-up">服務項目</h2>
-        <p class="section-subtitle fade-up">從零件供應到技術支援，提供全方位整合服務</p>
+        <h2 data-lang="zh" class="section-title fade-up">服務項目</h2>
+        <h2 data-lang="en" class="section-title fade-up">Our Services</h2>
+        <p data-lang="zh" class="section-subtitle fade-up">從零件供應到技術支援，提供全方位整合服務</p>
+        <p data-lang="en" class="section-subtitle fade-up">Comprehensive solutions from component supply to technical support</p>
         <div class="services-grid">
+          <!-- Service Card 1 -->
           <div class="service-card fade-up">
             <div class="service-icon">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
             </div>
-            <h3>原裝現貨供應</h3>
-            <p>專營各國際品牌原裝電子零件現貨，快速響應急單與缺料需求。</p>
+            <h3 data-lang="zh">原裝現貨供應</h3>
+            <h3 data-lang="en">Original Stock Supply</h3>
+            <p data-lang="zh">專營各國際品牌原裝電子零件現貨，快速響應急單與缺料需求。</p>
+            <p data-lang="en">Specializing in ready-to-ship original electronic components from top global brands.</p>
           </div>
+          <!-- Service Card 2 -->
           <div class="service-card fade-up">
             <div class="service-icon">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12"/><path d="M5.45 5.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg>
             </div>
-            <h3>庫存回收處置</h3>
-            <p>提供電子零件與模組呆滯料回收服務，協助企業活化資金與優化資產。</p>
+            <h3 data-lang="zh">庫存回收處置</h3>
+            <h3 data-lang="en">Excess Inventory Liquidation</h3>
+            <p data-lang="zh">提供電子零件與模組呆滯料回收服務，協助企業活化資金與優化資產。</p>
+            <p data-lang="en">Offering buyback and asset-recovery solutions for surplus components and modules.</p>
           </div>
+          <!-- Service Card 3 -->
           <div class="service-card fade-up">
             <div class="service-icon">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
             </div>
-            <h3>PCBA 代工代料</h3>
-            <p>提供一站式 PCBA 代工代料整合服務，確保品質與交付效率。</p>
+            <h3 data-lang="zh">PCBA 代工代料</h3>
+            <h3 data-lang="en">Turnkey PCBA Solutions</h3>
+            <p data-lang="zh">提供一站式 PCBA 代工代料整合服務，確保品質與交付效率。</p>
+            <p data-lang="en">Providing end-to-end PCBA assembly and material sourcing with rigorous quality control.</p>
           </div>
+          <!-- Service Card 4 -->
           <div class="service-card fade-up">
             <div class="service-icon">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
             </div>
-            <h3>晶片技術服務</h3>
-            <p>具備各品牌晶片解碼與燒錄專業技術，協助突破研發與生產瓶頸。</p>
+            <h3 data-lang="zh">晶片技術服務</h3>
+            <h3 data-lang="en">IC Technical Support</h3>
+            <p data-lang="zh">具備各品牌晶片解碼與燒錄專業技術，協助突破研發與生產瓶頸。</p>
+            <p data-lang="en">Delivering specialized IC decoding and programming services to support technical needs.</p>
           </div>
         </div>
       </div>
@@ -153,33 +239,47 @@
     <!-- ======== WHY CHOOSE US ======== -->
     <section class="why-us section-padding" id="why-us">
       <div class="container">
-        <h2 class="section-title fade-up">為什麼選擇豐權佑</h2>
-        <p class="section-subtitle fade-up">三大核心優勢，讓客戶安心合作</p>
+        <h2 data-lang="zh" class="section-title fade-up">為什麼選擇豐權佑</h2>
+        <h2 data-lang="en" class="section-title fade-up">Why Choose Us</h2>
+        <p data-lang="zh" class="section-subtitle fade-up">三大核心優勢，讓客戶安心合作</p>
+        <p data-lang="en" class="section-subtitle fade-up">Three core strengths that set us apart</p>
         <div class="why-us-grid">
+          <!-- Item 1 -->
           <div class="why-us-item fade-up">
             <div class="why-us-icon">
               <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
             </div>
-            <h3>原廠品質保障</h3>
-            <p>堅持 100% 原裝正品渠道，嚴格把關品質，確保供應穩定與可靠性</p>
+            <h3 data-lang="zh">原廠品質保障</h3>
+            <h3 data-lang="en">Guaranteed Authenticity</h3>
+            <p data-lang="zh">堅持 100% 原裝正品渠道，嚴格把關品質，確保供應穩定與可靠性</p>
+            <p data-lang="en">Strictly sourcing 100% original parts to ensure absolute reliability and system stability</p>
           </div>
+          <!-- Item 2 -->
           <div class="why-us-item fade-up">
             <div class="why-us-icon">
               <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
             </div>
-            <h3>快速彈性調度</h3>
-            <p>憑藉強大的現貨庫存與全球渠道整合能力，精準解決客戶急單與短缺難題</p>
+            <h3 data-lang="zh">快速彈性調度</h3>
+            <h3 data-lang="en">Agile Supply Chain</h3>
+            <p data-lang="zh">憑藉強大的現貨庫存與全球渠道整合能力，精準解決客戶急單與短缺難題</p>
+            <p data-lang="en">Leveraged by strong stock availability and global channel network for fast turnaround</p>
           </div>
+          <!-- Item 3 -->
           <div class="why-us-item fade-up">
             <div class="why-us-icon">
               <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
             </div>
-            <h3>技術與資產整合</h3>
-            <p>結合晶片解碼燒錄技術與呆滯料處置服務，提供超越單純買賣的全方位價值</p>
+            <h3 data-lang="zh">技術與資產整合</h3>
+            <h3 data-lang="en">Technical &amp; Asset Integration</h3>
+            <p data-lang="zh">結合晶片解碼燒錄技術與呆滯料處置服務，提供超越單純買賣的全方位價值</p>
+            <p data-lang="en">Combining technical IC services with excess inventory recovery for comprehensive value</p>
           </div>
         </div>
-        <div class="why-us-closing fade-up">
+        <div data-lang="zh" class="why-us-closing fade-up">
           <p>豐權佑電子秉持「誠信、專業、高效」的理念，以靈活的支援能力與專業技術，成為您最值得信賴的長期戰略夥伴。</p>
+        </div>
+        <div data-lang="en" class="why-us-closing fade-up">
+          <p>1STCHIP CO., LTD. is committed to quality, integrity, and efficiency, striving to be your most trusted long-term strategic partner in the global electronics market.</p>
         </div>
       </div>
     </section>
@@ -187,17 +287,21 @@
     <!-- ======== CONTACT ======== -->
     <section class="contact section-padding" id="contact">
       <div class="container">
-        <h2 class="section-title fade-up">聯絡我們</h2>
-        <p class="section-subtitle fade-up">歡迎與我們聯繫，我們將竭誠為您服務</p>
+        <h2 data-lang="zh" class="section-title fade-up">聯絡我們</h2>
+        <h2 data-lang="en" class="section-title fade-up">Contact Us</h2>
+        <p data-lang="zh" class="section-subtitle fade-up">歡迎與我們聯繫，我們將竭誠為您服務</p>
+        <p data-lang="en" class="section-subtitle fade-up">Get in touch with us — we're here to help</p>
         <div class="contact-grid">
           <div class="contact-info fade-up">
-            <h3>聯繫方式</h3>
+            <h3 data-lang="zh">聯繫方式</h3>
+            <h3 data-lang="en">Contact Information</h3>
             <div class="contact-info-item">
               <div class="contact-info-icon">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
               </div>
               <div>
-                <h4>公司地址</h4>
+                <h4 data-lang="zh">公司地址</h4>
+                <h4 data-lang="en">Address</h4>
                 <p>235603 新北市中和區建八路173號5樓</p>
               </div>
             </div>
@@ -206,7 +310,8 @@
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
               </div>
               <div>
-                <h4>聯繫電話</h4>
+                <h4 data-lang="zh">聯繫電話</h4>
+                <h4 data-lang="en">Phone</h4>
                 <p>0955-956-640</p>
               </div>
             </div>
@@ -215,7 +320,8 @@
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
               </div>
               <div>
-                <h4>電子信箱</h4>
+                <h4 data-lang="zh">電子信箱</h4>
+                <h4 data-lang="en">Email</h4>
                 <p>Chai1021@yahoo.com.tw</p>
               </div>
             </div>
@@ -224,8 +330,9 @@
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
               </div>
               <div>
-                <h4>負責人</h4>
-                <p>郭佳瑞 Rea Kuo</p>
+                <h4 data-lang="zh">負責人</h4>
+                <h4 data-lang="en">Contact Person</h4>
+                <p>Rea Kuo</p>
               </div>
             </div>
             <div class="contact-info-item">
@@ -233,63 +340,44 @@
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
               </div>
               <div>
-                <h4>匯款資訊</h4>
-                <p>國泰世華銀行 &middot; 131-03-500520-7</p>
+                <h4 data-lang="zh">匯款資訊</h4>
+                <h4 data-lang="en">Bank Information</h4>
+                <p>Cathay United Bank &middot; 131-03-500520-7</p>
               </div>
             </div>
           </div>
           <div class="contact-form fade-up">
-            <h3>線上詢價</h3>
+            <h3 data-lang="zh">線上詢價</h3>
+            <h3 data-lang="en">Inquiry Form</h3>
             <form id="contactForm" onsubmit="return handleSubmit(event)">
               <div class="form-row">
                 <div class="form-group">
-                  <label for="name">姓名</label>
-                  <input type="text" id="name" name="name" placeholder="請輸入您的姓名" required />
+                  <label data-lang="zh" for="name">姓名</label>
+                  <label data-lang="en" for="name">Name</label>
+                  <input type="text" id="name" name="name" data-zh-placeholder="請輸入您的姓名" data-en-placeholder="Your Name" required />
                 </div>
                 <div class="form-group">
-                  <label for="phone">電話</label>
-                  <input type="tel" id="phone" name="phone" placeholder="請輸入聯繫電話" />
+                  <label data-lang="zh" for="phone">電話</label>
+                  <label data-lang="en" for="phone">Phone</label>
+                  <input type="tel" id="phone" name="phone" data-zh-placeholder="請輸入聯繫電話" data-en-placeholder="Your Phone" />
                 </div>
               </div>
               <div class="form-group">
-                <label for="email">電子信箱</label>
-                <input type="email" id="email" name="email" placeholder="請輸入您的 Email" required />
+                <label data-lang="zh" for="email">電子信箱</label>
+                <label data-lang="en" for="email">Email</label>
+                <input type="email" id="email" name="email" data-zh-placeholder="請輸入您的 Email" data-en-placeholder="Your Email" required />
               </div>
               <div class="form-group">
-                <label for="message">需求描述</label>
-                <textarea id="message" name="message" placeholder="請描述您的需求，例如：需要的零件型號、數量等..." required></textarea>
+                <label data-lang="zh" for="message">需求描述</label>
+                <label data-lang="en" for="message">Message</label>
+                <textarea id="message" name="message" data-zh-placeholder="請描述您的需求，例如：需要的零件型號、數量等..." data-en-placeholder="Describe your requirements, e.g. part numbers, quantities, etc." required></textarea>
               </div>
-              <button type="submit" class="btn-submit">送出詢價</button>
+              <button type="submit" class="btn-submit">
+                <span data-lang="zh">送出詢價</span>
+                <span data-lang="en">Submit Inquiry</span>
+              </button>
             </form>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======== ENGLISH COMPANY PROFILE ======== -->
-    <section class="english-section" id="english">
-      <div class="container">
-        <h2 class="section-title fade-up">English Company Profile</h2>
-        <p class="section-subtitle fade-up">1STCHIP CO., LTD. — Your Trusted Partner in Electronics</p>
-        <div class="english-card fade-up">
-          <p>Established in 2018, <strong>1STCHIP CO., LTD.</strong> is a leading provider of electronic component distribution and integrated technical services. We are dedicated to delivering efficient, reliable, and flexible supply chain solutions to partners worldwide.</p>
-
-          <h4>Core Services</h4>
-          <ul>
-            <li><strong>Original Stock Supply</strong> — Specializing in ready-to-ship original electronic components from top global brands to quickly fill shortages and urgent demand.</li>
-            <li><strong>Excess Inventory Liquidation</strong> — Offering buyback and asset-recovery solutions for surplus components and modules to optimize working capital.</li>
-            <li><strong>Turnkey PCBA Solutions</strong> — Providing end-to-end PCBA assembly and material sourcing with rigorous quality control.</li>
-            <li><strong>IC Technical Support</strong> — Delivering specialized IC decoding and programming services to support technical and production needs.</li>
-          </ul>
-
-          <h4>Our Core Strengths</h4>
-          <ul>
-            <li><strong>Guaranteed Authenticity</strong> — Strictly sourcing 100% original parts to ensure absolute reliability and system stability.</li>
-            <li><strong>Agile Supply Chain</strong> — Leveraged by strong stock availability and global channel network to provide fast turnaround times for urgent orders.</li>
-            <li><strong>Technical &amp; Asset Integration</strong> — Combining technical IC services with excess inventory recovery to deliver comprehensive, high-value-added solutions.</li>
-          </ul>
-
-          <p style="margin-top: 20px; font-style: italic; color: var(--color-primary); font-weight: 500;">1STCHIP CO., LTD. is committed to quality, integrity, and efficiency, striving to be your most trusted long-term strategic partner in the global electronics market.</p>
         </div>
       </div>
     </section>
@@ -303,30 +391,49 @@
               <span class="nav-logo-icon">1st</span>
               <span>1STCHIP</span>
             </a>
-            <p>豐權佑電子有限公司，專營各品牌電子零件原裝現貨供應、庫存回收、PCBA 代工代料及芯片解碼燒錄技術服務。</p>
+            <p data-lang="zh">豐權佑電子有限公司，專業電子元件供應與整合服務商。</p>
+            <p data-lang="en">1STCHIP CO., LTD. — Professional electronic component distribution &amp; integration services.</p>
           </div>
           <div>
-            <h4>快速連結</h4>
+            <h4 data-lang="zh">快速連結</h4>
+            <h4 data-lang="en">Quick Links</h4>
             <div class="footer-links">
-              <a href="#home">首頁</a>
-              <a href="#about">關於我們</a>
-              <a href="#services">服務項目</a>
-              <a href="#english">English</a>
-              <a href="#contact">聯絡我們</a>
+              <div data-lang="zh">
+                <a href="#home">首頁</a>
+                <a href="#about">關於我們</a>
+                <a href="#services">服務項目</a>
+                <a href="#contact">聯絡我們</a>
+              </div>
+              <div data-lang="en">
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+              </div>
             </div>
           </div>
           <div>
-            <h4>服務項目</h4>
+            <h4 data-lang="zh">服務項目</h4>
+            <h4 data-lang="en">Services</h4>
             <div class="footer-links">
-              <a href="#services">原裝現貨供應</a>
-              <a href="#services">庫存回收</a>
-              <a href="#services">PCBA 代工代料</a>
-              <a href="#services">芯片解碼燒錄</a>
+              <div data-lang="zh">
+                <a href="#services">原裝現貨供應</a>
+                <a href="#services">庫存回收處置</a>
+                <a href="#services">PCBA 代工代料</a>
+                <a href="#services">晶片技術服務</a>
+              </div>
+              <div data-lang="en">
+                <a href="#services">Original Stock Supply</a>
+                <a href="#services">Inventory Liquidation</a>
+                <a href="#services">Turnkey PCBA</a>
+                <a href="#services">IC Technical Support</a>
+              </div>
             </div>
           </div>
         </div>
         <div class="footer-bottom">
-          <span>&copy; 2024 豐權佑電子有限公司 1STCHIP CO.,LTD. All Rights Reserved.</span>
+          <span data-lang="zh">&copy; 2024 豐權佑電子有限公司 1STCHIP CO.,LTD. All Rights Reserved.</span>
+          <span data-lang="en">&copy; 2024 1STCHIP CO., LTD. All Rights Reserved.</span>
           <span>統一編號：50761460</span>
         </div>
       </div>

@@ -3,10 +3,40 @@
  * Landing Page Scripts
  */
 
+// ======== Language Toggle ========
+var currentLang = 'zh';
+
+function toggleLang() {
+  var btn = document.getElementById('langToggle');
+  if (currentLang === 'zh') {
+    document.body.classList.add('lang-en');
+    btn.textContent = '中';
+    btn.classList.add('en');
+    currentLang = 'en';
+  } else {
+    document.body.classList.remove('lang-en');
+    btn.textContent = 'EN';
+    btn.classList.remove('en');
+    currentLang = 'zh';
+  }
+  updateFormPlaceholders();
+}
+
+function updateFormPlaceholders() {
+  var inputs = document.querySelectorAll('#contactForm input, #contactForm textarea');
+  inputs.forEach(function(input) {
+    var zhPlaceholder = input.getAttribute('data-zh-placeholder');
+    var enPlaceholder = input.getAttribute('data-en-placeholder');
+    if (zhPlaceholder && enPlaceholder) {
+      input.placeholder = currentLang === 'zh' ? zhPlaceholder : enPlaceholder;
+    }
+  });
+}
+
 // ======== Navbar Scroll Effect ========
-const navbar = document.getElementById('navbar');
-const navLinks = document.querySelectorAll('.nav-links a');
-const sections = document.querySelectorAll('section[id]');
+var navbar = document.getElementById('navbar');
+var navLinks = document.querySelectorAll('.inline-nav a');
+var sections = document.querySelectorAll('section[id]');
 
 function handleNavScroll() {
   if (window.scrollY > 60) {
@@ -24,7 +54,7 @@ function updateActiveLink() {
     var height = section.offsetHeight;
     var id = section.getAttribute('id');
     if (scrollPos >= top && scrollPos < top + height) {
-      navLinks.forEach(function(link) {
+      document.querySelectorAll('.inline-nav a').forEach(function(link) {
         link.classList.remove('active');
         if (link.getAttribute('href') === '#' + id) {
           link.classList.add('active');
@@ -88,22 +118,25 @@ function handleSubmit(event) {
   var message = form.querySelector('#message').value;
 
   if (!name || !email || !message) {
-    alert('請填寫所有必填欄位');
+    var msg = currentLang === 'zh' ? '請填寫所有必填欄位' : 'Please fill in all required fields';
+    alert(msg);
     return false;
   }
 
   // Frontend-only: show success message
   var btn = form.querySelector('.btn-submit');
-  var originalText = btn.textContent;
-  btn.textContent = '已送出，感謝您的詢價！';
+  var successMsg = currentLang === 'zh' ? '已送出，感謝您的詢價！' : 'Submitted! Thank you for your inquiry.';
+  btn.textContent = successMsg;
   btn.style.background = '#059669';
   btn.disabled = true;
 
   setTimeout(function() {
-    btn.textContent = originalText;
+    var resetText = currentLang === 'zh' ? '送出詢價' : 'Submit Inquiry';
+    btn.textContent = resetText;
     btn.style.background = '';
     btn.disabled = false;
     form.reset();
+    updateFormPlaceholders();
   }, 3000);
 
   return false;
@@ -113,4 +146,5 @@ function handleSubmit(event) {
 document.addEventListener('DOMContentLoaded', function() {
   initScrollAnimations();
   handleNavScroll();
+  updateFormPlaceholders();
 });
