@@ -735,7 +735,7 @@ ul {
   line-height: 1.8;
 }
 
-.about-closing p[data-lang="en"] {
+.about-closing p.en {
   font-family: 'Inter', 'Noto Sans TC', sans-serif;
 }
 
@@ -994,30 +994,40 @@ ul {
 /* ============================================
    Language Visibility Control (MUST be last)
    ============================================ */
-[data-lang="en"] {
+
+/* Default: hide all English content */
+.en {
   display: none !important;
 }
 
-body.lang-en [data-lang="zh"] {
+/* When English mode: hide Chinese, show English */
+body.lang-en .zh {
   display: none !important;
 }
 
-body.lang-en [data-lang="en"] {
+body.lang-en .en {
   display: block !important;
 }
 
-body.lang-en .inline-nav[data-lang="en"] {
+/* Inline elements */
+body.lang-en .inline-nav.en {
   display: inline-flex !important;
 }
 
-body.lang-en [data-lang="en"].inline-span {
+body.lang-en .inline-span.en {
   display: inline !important;
 }
 
-body.lang-en .about-service-card [data-lang="en"] {
+/* Service and strength cards */
+body.lang-en .about-service-card .en {
   display: block !important;
 }
 
-body.lang-en .about-strength-card [data-lang="en"] {
+body.lang-en .about-strength-card .en {
   display: block !important;
+}
+
+/* Ensure lang toggle button is always visible */
+.lang-toggle {
+  display: inline-flex !important;
 }

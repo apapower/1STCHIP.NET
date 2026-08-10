@@ -11,18 +11,16 @@ function toggleLang() {
   if (currentLang === 'zh') {
     document.body.classList.add('lang-en');
     btn.textContent = '中';
-    btn.classList.add('en');
     currentLang = 'en';
   } else {
     document.body.classList.remove('lang-en');
     btn.textContent = 'EN';
-    btn.classList.remove('en');
     currentLang = 'zh';
   }
+}
 
 // ======== Navbar Scroll Effect ========
 var navbar = document.getElementById('navbar');
-var navLinks = document.querySelectorAll('.inline-nav a');
 var sections = document.querySelectorAll('section[id]');
 
 function handleNavScroll() {
@@ -57,16 +55,18 @@ window.addEventListener('scroll', handleNavScroll, { passive: true });
 var navToggle = document.getElementById('navToggle');
 var navMenu = document.getElementById('navLinks');
 
-navToggle.addEventListener('click', function() {
-  navMenu.classList.toggle('open');
-});
-
-// Close mobile menu on link click
-navMenu.querySelectorAll('a').forEach(function(link) {
-  link.addEventListener('click', function() {
-    navMenu.classList.remove('open');
+if (navToggle && navMenu) {
+  navToggle.addEventListener('click', function() {
+    navMenu.classList.toggle('open');
   });
-});
+
+  // Close mobile menu on link click
+  navMenu.querySelectorAll('a').forEach(function(link) {
+    link.addEventListener('click', function() {
+      navMenu.classList.remove('open');
+    });
+  });
+}
 
 // ======== Language Toggle Button ========
 var langToggleBtn = document.getElementById('langToggle');
@@ -101,8 +101,6 @@ function initScrollAnimations() {
     });
   }
 }
-
-
 
 // ======== Initialize ========
 document.addEventListener('DOMContentLoaded', function() {
