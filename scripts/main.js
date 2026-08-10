@@ -81,6 +81,12 @@ navMenu.querySelectorAll('a').forEach(function(link) {
   });
 });
 
+// ======== Language Toggle Button ========
+var langToggleBtn = document.getElementById('langToggle');
+if (langToggleBtn) {
+  langToggleBtn.addEventListener('click', toggleLang);
+}
+
 // ======== Scroll Fade-up Animation ========
 function initScrollAnimations() {
   var fadeElements = document.querySelectorAll('.fade-up');
