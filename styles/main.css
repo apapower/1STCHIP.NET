@@ -159,37 +159,11 @@ ul {
   color: var(--color-white);
 }
 
-/* Language visibility control */
-[data-lang="en"] {
-  display: none !important;
-}
-
-body.lang-en [data-lang="zh"] {
-  display: none !important;
-}
-
-body.lang-en [data-lang="en"] {
-  display: block !important;
-}
-
-/* Inline elements for nav */
-body.lang-en .inline-nav[data-lang="en"] {
-  display: inline-flex !important;
-}
-
-body.lang-en [data-lang="en"].inline-span {
-  display: inline !important;
-}
-
 /* Inline nav container for language toggle */
 .inline-nav {
   display: inline-flex;
   align-items: center;
   gap: 32px;
-}
-
-body.lang-en .inline-nav[data-lang="en"] {
-  display: inline-flex !important;
 }
 
 .inline-nav a {
@@ -1095,4 +1069,35 @@ body.lang-en .inline-nav[data-lang="en"] {
     align-items: center;
     text-align: center;
   }
+}
+
+/* ============================================
+   Language Visibility Control (MUST be last)
+   ============================================ */
+[data-lang="en"] {
+  display: none !important;
+}
+
+body.lang-en [data-lang="zh"] {
+  display: none !important;
+}
+
+body.lang-en [data-lang="en"] {
+  display: block !important;
+}
+
+body.lang-en .inline-nav[data-lang="en"] {
+  display: inline-flex !important;
+}
+
+body.lang-en [data-lang="en"].inline-span {
+  display: inline !important;
+}
+
+body.lang-en .about-service-card [data-lang="en"] {
+  display: block !important;
+}
+
+body.lang-en .about-strength-card [data-lang="en"] {
+  display: block !important;
 }
