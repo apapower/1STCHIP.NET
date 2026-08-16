@@ -1,6 +1,7 @@
-# AGENTS.md - 豐權佑電子 1STCHIP
+# AGENTS.md - 1STCHIP.NET（豐權佑電子）
 
 ## 项目概览
+- 项目名称：1STCHIP.NET
 - 类型：企业官网落地页（单页滚动式）
 - 公司：豐權佑電子有限公司（1STCHIP CO.,LTD）
 - 行业：台湾电子元器件分销
